@@ -17,7 +17,17 @@
   #hardware.xone.enable = true;
 
   # Fixes Finals crashing on startup
-  #boot.kernelParams = [ "clearcpuid=304" ];
+  boot.kernelParams = [ "clearcpuid=304" ];
+
+  services.udev.packages = [
+    (pkgs.writeTextFile {
+      name = "steamcontroller-udev-rules";
+      text = builtins.readFile ./steamcontroller.rules;
+      destination = "/etc/udev/rules.d/70-steamcontroller.rules";
+    })
+  ];
+
+
 
   environment.systemPackages = with pkgs; [
       steam
