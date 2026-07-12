@@ -388,7 +388,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     p2pool
     timer
     wireshark
-    mullvad-vpn
+    proton-vpn
     syncthing
     syncthingtray
     libnotify
