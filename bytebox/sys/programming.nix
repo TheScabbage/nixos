@@ -60,6 +60,7 @@
     # Python
     (python3.withPackages (p: with p; [
       pillow
+      faster-whisper
     ]))
     #(python311.withPackages (p: with p; [
     #    numpy
