@@ -292,7 +292,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     man-db.enable = false;
     mandoc.enable = true;
   };
-  documentation.man.generateCaches = true;
+  documentation.man.cache.enable = true;
 
   programs.wireshark.enable = true;
 
