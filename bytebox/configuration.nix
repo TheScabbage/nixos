@@ -364,7 +364,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     dos2unix
     entr
     gcc
-    wxGTK32
+    wxwidgets_3_2
     tbb
     openssl
     pkg-config
