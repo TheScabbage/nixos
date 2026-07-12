@@ -25,6 +25,7 @@
     udot = "pushd ~/dotfiles && stow . && popd && echo \"Dotfiles updated.\" || echo \"Failed to update dotfiles.\"";
     fcd = "cd $(fzf --walker=dir,follow,hidden)";
     cr  = "clear";
+    ct  = "pushd .; set claude_dir /tmp/claude_(date +%s); mkdir $claude_dir; cd $claude_dir; claude; popd;";
     mtm = "~/.config/tmux/startup.sh";
     tma = "tmux attach";
     ndkb = "~/Android/Sdk/ndk/ndk-build";
