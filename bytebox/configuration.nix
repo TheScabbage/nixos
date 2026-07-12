@@ -343,6 +343,12 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     sshfs
     testdisk
     nix-search-cli
+    sox
+    csound
+    socat
+
+    whisper-cpp
+    piper-tts
 
     gpu-screen-recorder
     mpv
