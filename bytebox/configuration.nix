@@ -44,10 +44,10 @@
   services.resolved.enable = true;
 
   boot.loader.systemd-boot.enable = true;
-  systemd.user.extraConfig = ''
-    DefaultTimeoutStopSec=30s
-    DefaultTimeoutKillSec=10s
-  '';
+  systemd.user.settings.Manager = {
+    DefaultTimeoutStopSec = "30s";
+    DefaultTimeoutKillSec = "10s";
+  };
 
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.grub.configurationName = "Nix";
@@ -193,6 +193,7 @@
     "dotnet-runtime-7.0.20"
     "dotnet-sdk-6.0.428"
     "dotnet-sdk-7.0.410"
+    "electron-39.8.10" # needed for bitwarden desktop
   ];
 
   # Graphics
@@ -351,7 +352,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     piper-tts
 
     gpu-screen-recorder
-    mpv
+    #mpv
     fd
     fselect
     zoxide
@@ -455,6 +456,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     kdePackages.spectacle
     kdePackages.kconfig
     kdePackages.qttools
+    kdePackages.kpmcore
     shutter
     #rustdesk
     #rustdesk-server
