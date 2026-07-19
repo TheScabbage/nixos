@@ -461,7 +461,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     #rustdesk
     #rustdesk-server
     #xemu
-    rpcs3
+    #rpcs3
     #qemu_full
     #virt-manager
     ksnip
@@ -480,7 +480,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     input-leap
     zulip
     meshlab
-    f3d
+    #f3d
     gpu-screen-recorder-gtk
     deskflow
     sidequest
