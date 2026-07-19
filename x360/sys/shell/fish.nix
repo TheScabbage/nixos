@@ -1,0 +1,43 @@
+{ config, pkgs, ... }:
+{
+  programs.fish.enable = true;
+
+  # Shell aliases
+  programs.fish.shellAliases = {
+    l = "eza -alh";
+    lg = "lazygit";
+    cfg = "pushd . && cd $HOME/.config/nixos/x360/ && nvim ./configuration.nix && popd";
+    #nbs = "sudo nixos-rebuild switch -I nixos-config=$HOME/.config/nixos/x360/configuration.nix";
+    nbs = "pushd . && cd $HOME/.config/nixos/x360/ && sudo nixos-rebuild switch --flake . && popd";
+    nuf = "pushd . && cd $HOME/.config/nixos/x360/ && nix flake update && popd";
+    ndg = "sudo nix-collect-garbage --delete-older-than 7d";
+    try = "nix-shell -p ";
+    search = "nix search nixpkgs ";
+    v   = "nvim";
+    vw  = "neovide . &";
+    sd  = "pwd > ~/.local/share/jumpdir";
+    jd  = "cd $(cat ~/.local/share/jumpdir)";
+    clone = "git clone --recursive ";
+    oc  = "find . | entr -r ";
+    ns  = "nix-shell ";
+    nsp = "nix-shell --pure ";
+    vid = "neovide";
+    udot = "pushd ~/dotfiles && stow . && popd && echo \"Dotfiles updated.\" || echo \"Failed to update dotfiles.\"";
+    fcd = "cd $(fzf --walker=dir,follow,hidden)";
+    cr  = "clear";
+    ct  = "pushd .; set claude_dir /tmp/claude_(date +%s); mkdir $claude_dir; cd $claude_dir; claude; popd;";
+    mtm = "~/.config/tmux/startup.sh";
+    tma = "tmux attach";
+    ndkb = "~/Android/Sdk/ndk/ndk-build";
+    tr = "trash";
+    u = "cd ..";
+    "..." = "cd ../..";
+    "...." = "cd ../../..";
+    "....." = "cd ../../../..";
+    b = "cd -";
+    yz = "yazi";
+    mkzigexe = "~/.config/fish/create_zig_exe.sh";
+    cal = "calcurse";
+    jot = "~/projects/jot/zig-out/bin/jot";
+  };
+}

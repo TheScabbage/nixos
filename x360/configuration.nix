@@ -8,7 +8,13 @@
   imports =
     [ # Include the results of the hardware scan.
       ./hardware-configuration.nix
+      ./sys/cli.nix
+      ./sys/programming.nix
+      ./sys/shell/fish.nix
     ];
+
+  # Enable flakes
+  nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
   # Bootloader.
   boot.loader.systemd-boot.enable = true;
@@ -80,6 +86,7 @@
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users."scabbage" = {
+    shell = pkgs.fish;
     isNormalUser = true;
     description = "scabbage";
     extraGroups = [ "networkmanager" "wheel" ];
@@ -91,6 +98,9 @@
 
   # Install firefox.
   programs.firefox.enable = true;
+
+  # Make neovim the default text editor
+  environment.variables.EDITOR = "nvim";
 
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
