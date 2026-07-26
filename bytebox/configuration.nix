@@ -284,7 +284,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
   #virtualisation.virtualbox.host.enable = true;
   users.extraGroups.vboxusers.members = [ "scabbage" ];
 
-  services.locate.enable = true;
+  #services.locate.enable = true;
 
   # Enable manpages
   documentation.dev.enable = true;
