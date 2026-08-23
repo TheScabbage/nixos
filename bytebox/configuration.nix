@@ -151,7 +151,7 @@
     DOTNET_SYSTEM_GLOBALIZATION_INVARIANT = "true";
     #PAGER = "sh -c 'col -bx | bat -l man -p'";
     #MANPAGER = "sh -c 'col -bx | bat -l man -p'";
-    DOTNET_ROOT = "${pkgs.dotnet-sdk}/share/dotnet";
+    DOTNET_ROOT = "${pkgs.dotnet-sdk_10}/share/dotnet";
   };
 
   systemd.services.gsr-kms-server = {

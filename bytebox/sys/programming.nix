@@ -38,7 +38,7 @@
     # CSharp
     roslyn
     roslyn-ls
-    dotnet-sdk_9
+    dotnet-sdk_10
     #omnisharp-roslyn
     #dotnet-runtime_8
     #dotnet-runtime
