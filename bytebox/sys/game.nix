@@ -34,6 +34,7 @@
       steamcmd
       steam-tui
       steam-run
+      heroic
       gamescope
       protonplus
       xemu
