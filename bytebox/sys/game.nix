@@ -27,8 +27,6 @@
     })
   ];
 
-
-
   environment.systemPackages = with pkgs; [
       steam
       steamcmd
