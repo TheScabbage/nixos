@@ -207,6 +207,19 @@
   services.openssh.settings.PasswordAuthentication = false;
 
   services.tailscale.enable = true;
+  services.tailscale.extraSetFlags = [ "--operator=scabbage" ];
+  systemd.services.taildrop-receive = {
+    description = "Auto-accept Taildrop files";
+    after = [ "tailscaled.service" ];
+    wants = [ "tailscaled.service" ];
+    wantedBy = [ "multi-user.target" ];
+    serviceConfig = {
+      User = "scabbage";
+      ExecStart = "${pkgs.tailscale}/bin/tailscale file get --loop --wait --conflict=rename /home/scabbage/downloads";
+      Restart = "on-failure";
+      RestartSec = 5;
+    };
+  };
 
   # Flatpak
   services.flatpak.enable = true;
