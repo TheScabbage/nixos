@@ -46,6 +46,7 @@
       sunshine
       mesa
       libva
+      pince
   ];
 
   security.wrappers.sunshine = {
