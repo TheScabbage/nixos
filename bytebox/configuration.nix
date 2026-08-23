@@ -360,6 +360,8 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     sox
     csound
     socat
+    bubblewrap
+    passt
 
     whisper-cpp
     piper-tts
