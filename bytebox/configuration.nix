@@ -268,6 +268,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     user = "scabbage";
     dataDir = "/home/scabbage/documents/scabbagenotes";
     configDir = "/home/scabbage/.config/syncthing";
+    
   };
 
   # Sets up all the libraries to load
@@ -362,6 +363,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     socat
     bubblewrap
     passt
+    espeak
 
     whisper-cpp
     piper-tts
