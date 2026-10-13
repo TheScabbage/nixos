@@ -501,8 +501,8 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     #f3d
     gpu-screen-recorder-gtk
     deskflow
-    sidequest
     frame-media-converter
+    f3d
 
     # Talk with monkeys
     signal-desktop # kinda unreliable cuz it often locks the user out when not updated
