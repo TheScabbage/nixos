@@ -30,6 +30,7 @@
     mtm = "~/.config/tmux/startup.sh";
     tma = "tmux attach";
     ndkb = "~/Android/Sdk/ndk/ndk-build";
+    xo = "xdg-open ";
     tr = "trash";
     u = "cd ..";
     "..." = "cd ../..";
@@ -40,5 +41,6 @@
     mkzigexe = "~/.config/fish/create_zig_exe.sh";
     cal = "calcurse";
     jot = "~/projects/jot/zig-out/bin/jot";
+    fg = "git ls-files | fzf --preview 'git log --oneline -- {}' | xargs -I{} git log -p -- {}";
   };
 }
