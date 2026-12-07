@@ -45,6 +45,8 @@
       mesa
       libva
       pince
+      sidequest
+      itch
   ];
 
   security.wrappers.sunshine = {
