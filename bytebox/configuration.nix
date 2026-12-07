@@ -22,6 +22,7 @@
   nix.settings.max-jobs = 4;
   nix.settings.cores = 8;
 
+
   nix.settings.trusted-users = [ "root" "scabbage" ];
   nix.settings.substituters = [
     "https://cache.nixos.org/"
@@ -181,7 +182,6 @@
       inkscape
       rnote
       qdirstat
-      #davinci-resolve
       verilator
     ];
   };
@@ -194,6 +194,7 @@
     "dotnet-sdk-6.0.428"
     "dotnet-sdk-7.0.410"
     "electron-39.8.10" # needed for bitwarden desktop
+    "sidequest-0.10.42"
   ];
 
   # Graphics
@@ -274,6 +275,20 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
   # Sets up all the libraries to load
   programs.nix-ld.enable = true;
   programs.nix-ld.libraries = with pkgs; [
+    libGL
+    vulkan-loader
+    libxkbcommon
+    wayland
+    libx11
+    libxcursor
+    libxrandr
+    libxi
+    libxext
+    alsa-lib
+    libpulseaudio
+    udev
+    gtk3
+
     #stdenv.cc.cc 
     #zlib
     #openssl
@@ -454,6 +469,9 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     scanmem
     kooha
     zenity
+    cdrdao
+    cdparanoia
+    kdePackages.audiocd-kio
 
     # Phat GUI Apps
     ghostty
@@ -468,6 +486,9 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     qbittorrent
     bitwarden-desktop
     thunderbird
+    davinci-resolve
+    shotcut
+    kdePackages.kdenlive
     obsidian
     libreoffice
     kdePackages.kcalc
@@ -503,6 +524,7 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu
     deskflow
     frame-media-converter
     f3d
+    moonlight-qt
 
     # Talk with monkeys
     signal-desktop # kinda unreliable cuz it often locks the user out when not updated
