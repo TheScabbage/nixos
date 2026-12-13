@@ -60,6 +60,7 @@
     # Python
     (python3.withPackages (p: with p; [
       pillow
+      pyserial
       faster-whisper
     ]))
     #(python311.withPackages (p: with p; [
@@ -68,5 +69,7 @@
     #    #pip
     #    #openai
     #]))
+
+    claude-code
   ];
 }
