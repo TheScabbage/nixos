@@ -27,6 +27,7 @@
     fcd = "cd $(fzf --walker=dir,follow,hidden)";
     cr  = "clear";
     ct  = "pushd .; set claude_dir /tmp/claude_(date +%s); mkdir $claude_dir; cd $claude_dir; claude; popd;";
+    sc  = "~/projects/slopcode/zig-out/bin/slopcode";
     mtm = "~/.config/tmux/startup.sh";
     tma = "tmux attach";
     ndkb = "~/Android/Sdk/ndk/ndk-build";
