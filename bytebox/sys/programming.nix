@@ -11,6 +11,7 @@
     # Zig
     #zig
     zig_0_15
+    (writeShellScriptBin "zig17" ''exec ${zig_0_17}/bin/zig "$@"'')
     #zls
 
     # Rust
