@@ -10,8 +10,8 @@
   environment.systemPackages = with pkgs; [
     # Zig
     #zig
-    zig_0_15
-    (writeShellScriptBin "zig17" ''exec ${zig_0_17}/bin/zig "$@"'')
+    (writeShellScriptBin "zig" ''exec ${zig_0_17}/bin/zig "$@"'')
+    (writeShellScriptBin "zig15" ''exec ${zig_0_15}/bin/zig "$@"'')
     #zls
 
     # Rust
@@ -47,6 +47,7 @@
     icu
     powershell
     vimPlugins.omnisharp-extended-lsp-nvim
+    asciidoc
     mono
 
     # Arduino
